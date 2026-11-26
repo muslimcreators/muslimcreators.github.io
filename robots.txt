@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muslimcreators.github.io/muslimcreators.github.io-2/sitemap.xml
